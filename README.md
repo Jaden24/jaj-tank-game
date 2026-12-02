@@ -1,10 +1,5 @@
 # Epic Tanks - Online Multiplayer Tank Game
 
-## Team Members
-- Junki Lee
-- Josh Shrock
-- Anuj Suvarna
-
 ## Project Overview
 Our pygame project is inspired by the classic Tank Trouble game. Unlike the original local game, our version is an online multiplayer game where you can play with real people. The gameplay involves dodging and shooting shells at opponent tanks in a randomized map environment.
 
